@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Développeur Web | Mohamed</title>
+    <meta name="description" content="Portfolio de Mohamed, développeur web passionné : projets, compétences, contact, technologies modernes. Découvrez mon univers professionnel !">
+    <meta name="keywords" content="portfolio, développeur web, Mohamed, projets, compétences, HTML, CSS, JavaScript, React, Node.js, API, web, moderne, contact">
+    <meta name="author" content="Mohamed">
+    <meta property="og:title" content="Portfolio Développeur Web | Mohamed">
+    <meta property="og:description" content="Découvrez les projets, compétences et contact de Mohamed, développeur web passionné.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/p4.jpg">
+    <meta property="og:url" content="https://votre-domaine.com/">
+    <link rel="icon" type="image/png" href="images/p4.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+        <!-- Loader animé -->
+        <div id="loader">
+            <div class="spinner">
+                <div></div><div></div><div></div><div></div>
+            </div>
+        </div>
+        <!-- Sélecteur de langue -->
+        <div id="lang-switcher" style="position:fixed;top:20px;left:24px;z-index:2100;">
+            <select id="lang-select" aria-label="Changer la langue" style="padding:4px 10px;border-radius:6px;border:1px solid #00d4ff;background:#232a38;color:#fff;font-weight:600;">
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+                <option value="ru">Русский</option>
+            </select>
+        </div>
+        <!-- Mode Switcher -->
+        <button id="mode-switch" aria-label="Changer le mode d'affichage" title="Changer le mode d'affichage">
+                <span id="mode-icon">🌙</span>
+        </button>
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-list">
+                <span></span><span></span><span></span>
+            </button>
+            <ul id="nav-list" class="nav-list">
+                <li><a href="#home" data-i18n="nav_home">Accueil</a></li>
+                <li><a href="#about" data-i18n="nav_about">À propos</a></li>
+                <li><a href="#projects" data-i18n="nav_projects">Projets</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-label="Accueil">
+        <div class="container hero-flex">
+            <div class="hero-img-wrapper">
+                <img src="images/p4.jpg" alt="Photo de Mohamed, développeur web" class="profile-img large profile-3d" loading="eager">
+            </div>
+            <div class="hero-content">
+                <h1>Bonjour, je suis <span class="highlight">Mohamed</span><br><span class="highlight">Développeur Fulstacks</span></h1>
+                <div class="reveal-bar"></div>
+                <p class="hero-desc" data-i18n="hero_desc">Je conçois des applications web/mobile modernes, performantes et élégantes.<br>Passionné par l'innovation et la résolution de problèmes.</p>
+                <a href="#about" class="cta-btn cta-hero" aria-label="En savoir plus sur Mohamed" data-i18n="hero_learn">En savoir plus</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about" aria-label="À propos de Mohamed">
+        <div class="container">
+            <h2 data-i18n="about_title">À propos de moi</h2>
+            <div class="reveal-bar"></div>
+            <p data-i18n="about_text">Développeur web passionné, j'ai une solide expérience dans la création d'applications modernes, performantes et élégantes. J'aime résoudre des problèmes complexes, apprendre en continu et proposer des solutions innovantes adaptées aux besoins des clients et du marché.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills" aria-label="Compétences de Mohamed">
+        <div class="container">
+            <h2 data-i18n="skills_title">Compétences</h2>
+            <div class="reveal-bar"></div>
+            <div class="skills-grid">
+                <div class="skill">
+                    <span class="skill-title">HTML5</span>
+                    <div class="skill-bar"><div class="skill-level" style="width: 95%" aria-label="HTML5 niveau 95%"></div></div>
+                </div>
+                <div class="skill">
+                    <span class="skill-title">CSS3 / SASS</span>
+                    <div class="skill-bar"><div class="skill-level" style="width: 90%" aria-label="CSS3/SASS niveau 90%"></div></div>
+                </div>
+                <div class="skill">
+                    <span class="skill-title">JavaScript/TypeScript</span>
+                    <div class="skill-bar"><div class="skill-level" style="width: 88%" aria-label="JavaScript niveau 88%"></div></div>
+                </div>
+                <div class="skill">
+                    <span class="skill-title">React.js</span>
+                    <div class="skill-bar"><div class="skill-level" style="width: 80%" aria-label="React.js niveau 80%"></div></div>
+                </div>
+                 <div class="skill">
+                    <span class="skill-title">Java</span>
+                    <div class="skill-bar"><div class="skill-level" style="width: 88%" aria-label="JavaScript niveau 88%"></div></div>
+                </div>
+                <div class="skill">
+                    <span class="skill-title">Angular</span>
+                    <div class="skill-bar"><div class="skill-level" style="width: 60%" aria-label="React.js niveau 80%"></div></div>
+                </div>
+                 <div class="skill">
+                    <span class="skill-title">Flutter</span>
+                    <div class="skill-bar"><div class="skill-level" style="width: 80%" aria-label="React.js niveau 80%"></div></div>
+                </div>
+                <div class="skill">
+                    <span class="skill-title">Node.js</span>
+                    <div class="skill-bar"><div class="skill-level" style="width: 75%" aria-label="Node.js niveau 75%"></div></div>
+                </div>
+                <div class="skill">
+                    <span class="skill-title">API REST</span>
+                    <div class="skill-bar"><div class="skill-level" style="width: 85%" aria-label="API REST niveau 85%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects" aria-label="Projets de Mohamed">
+        <div class="container">
+            <h2 data-i18n="projects_title">Projets</h2>
+            <div class="reveal-bar"></div>
+            <div class="projects-grid">
+                <div class="project">
+                    <h3 data-i18n="project1_title">Portfolio Moderne</h3>
+                    <p data-i18n="project1_desc">Un site portfolio responsive et animé, mettant en avant mes compétences et réalisations avec une expérience utilisateur soignée.</p>
+                    <a href="#" class="cta-btn" aria-label="Voir le projet Portfolio Moderne" data-i18n="project1_btn">Voir le projet</a>
+                </div>
+                <div class="project">
+                    <h3 data-i18n="project2_title">Application de Gestion</h3>
+                    <p data-i18n="project2_desc">Application web pour la gestion de tâches et de projets, avec interface intuitive, notifications et statistiques en temps réel.</p>
+                    <a href="#" class="cta-btn" aria-label="Voir le projet Application de Gestion" data-i18n="project2_btn">Voir le projet</a>
+                </div>
+                <div class="project">
+                    <h3 data-i18n="project3_title">API RESTful</h3>
+                    <p data-i18n="project3_desc">Développement d'une API sécurisée et performante pour l'intégration de services tiers et la gestion de données.</p>
+                    <a href="#" class="cta-btn" aria-label="Voir le projet API RESTful" data-i18n="project3_btn">Voir le projet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" aria-label="Contact Mohamed">
+        <div class="container">
+            <h2 data-i18n="contact_title">Contact</h2>
+            <div class="reveal-bar"></div>
+            <p data-i18n="contact_text">Vous souhaitez collaborer, discuter d’un projet ou simplement échanger ?<br>N’hésitez pas à me contacter !</p>
+            <a href="mailto:your.email@example.com" class="cta-btn" aria-label="Envoyer un mail à Mohamed" data-i18n="contact_btn">Me contacter</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p data-i18n="footer_text">&copy; 2025 Mohamed | Portfolio Développeur</p>
+            <div class="social-links">
+                <a href="https://wa.me/1234567890" target="_blank" aria-label="WhatsApp" class="social-icon whatsapp">
+                    <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#25D366"/><path d="M23.5 19.5c-.3-.2-1.7-.8-2-1s-.5-.2-.7.1c-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-1.6-.8-2.7-1.5-3.8-3.4-.3-.5.3-.5.8-1.7.1-.2 0-.4 0-.6s-.1-.4-.2-.6c-.1-.2-.7-1.7-1-2.3-.3-.6-.6-.5-.8-.5h-.7c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.8.6.2 1.1.3 1.5.2.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z" fill="#fff"/></svg>
+                </a>
+                <a href="https://t.me/username" target="_blank" aria-label="Telegram" class="social-icon telegram">
+                    <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#229ED9"/><path d="M23.2 10.6l-2.2 10.4c-.2.8-.7 1-1.4.6l-3.8-2.8-1.8.9c-.2.1-.3 0-.4-.2l-.3-1.1c-.1-.2 0-.3.1-.4l7.1-6.4c.2-.2 0-.3-.2-.2l-8.8 3.5-1.1-.3c-.7-.2-.7-.7.1-1l11.1-4.3c.6-.2 1.1.1.9 1z" fill="#fff"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+<script>
+// Menu burger responsive
+const burger = document.getElementById('burger');
+const navList = document.getElementById('nav-list');
+const bodyEl = document.body;
+burger.addEventListener('click', function() {
+    navList.classList.toggle('open');
+    burger.classList.toggle('open');
+    const expanded = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', !expanded);
+    if(navList.classList.contains('open')) {
+        bodyEl.classList.add('menu-open');
+    } else {
+        bodyEl.classList.remove('menu-open');
+    }
+});
+// Fermer le menu au clic sur un lien (mobile)
+document.querySelectorAll('.nav-list a').forEach(link => {
+    link.addEventListener('click', () => {
+        navList.classList.remove('open');
+        burger.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+        bodyEl.classList.remove('menu-open');
+    });
+});
+</script>
+<script>
+// Loader animé
+window.addEventListener('load', function() {
+    setTimeout(() => {
+        document.getElementById('loader').classList.add('hide');
+    }, 900);
+});
+
+// Parallax Hero
+const hero = document.querySelector('.hero');
+if(hero) {
+    window.addEventListener('scroll', function() {
+        let offset = window.scrollY * 0.25;
+        hero.style.backgroundPosition = `center ${offset}px`;
+    });
+}
+
+// Effet 3D sur la photo de profil
+const profile3d = document.querySelector('.profile-3d');
+if(profile3d) {
+    profile3d.addEventListener('mousemove', function(e) {
+        const rect = this.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width/2;
+        const centerY = rect.height/2;
+        const rotateX = (centerY - y) / 12;
+        const rotateY = (x - centerX) / 12;
+        this.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.04)`;
+        this.style.boxShadow = `${-rotateY*2}px ${rotateX*2}px 32px #00d4ff44`;
+    });
+    profile3d.addEventListener('mouseleave', function() {
+        this.style.transform = '';
+        this.style.boxShadow = '';
+    });
+}
+
+// Reveal sur titres
+document.querySelectorAll('h1, h2').forEach(el => {
+    el.classList.add('reveal-title');
+});
+// Reveal barres
+document.querySelectorAll('.reveal-bar').forEach(bar => {
+    bar.classList.add('reveal-anim');
+});
+</script>
+</body>
+<script>
+// Mode clair/sombre
+const modeSwitch = document.getElementById('mode-switch');
+const modeIcon = document.getElementById('mode-icon');
+const body = document.body;
+if(localStorage.getItem('theme') === 'light') {
+    body.classList.add('light-mode');
+    modeIcon.textContent = '☀️';
+}
+modeSwitch.addEventListener('click', () => {
+    body.classList.toggle('light-mode');
+    if(body.classList.contains('light-mode')) {
+        modeIcon.textContent = '☀️';
+        localStorage.setItem('theme', 'light');
+    } else {
+        modeIcon.textContent = '🌙';
+        localStorage.setItem('theme', 'dark');
+    }
+});
+</script>
+</body>
+</html>
